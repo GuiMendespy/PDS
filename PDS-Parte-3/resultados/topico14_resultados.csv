@@ -1,0 +1,20 @@
+Parametro,Valor
+Frequência de amostragem (Hz),1000.0
+Duração (s),2.0
+Número de amostras,2000
+Frequência desejada (Hz),60.0
+Frequência interferente (Hz),320.0
+Frequência de corte (Hz),150.0
+Ordem do filtro,4
+Desvio padrão do ruído,0.25
+RMS desejado,0.7071067811865476
+RMS original,0.9330374645444705
+RMS filtrado,0.7182342325370735
+Redução RMS (%),23.021930004950942
+Ganho teórico em 60 Hz (dB),-0.001676006332341938
+Ganho teórico em 150 Hz (dB),-3.0102999566398125
+Ganho teórico em 320 Hz (dB),-39.22618664468632
+Ganho medido em 60 Hz (dB),-0.015946025026293567
+Ganho medido em 320 Hz (dB),-39.19038169562598
+Módulo máximo dos polos,0.726076376582792
+Filtro estável,True
